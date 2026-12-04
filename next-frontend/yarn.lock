@@ -4554,13 +4554,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@redocly/cli@npm:2.84.0":
-  version: 2.84.0
-  resolution: "@redocly/cli@npm:2.84.0"
+"@redocly/cli@npm:2.87.0":
+  version: 2.87.0
+  resolution: "@redocly/cli@npm:2.87.0"
   bin:
     openapi: bin/cli.js
     redocly: bin/cli.js
-  checksum: 10c0/f0bbab8610a723116d38b910045d3ab13244dcaf070746dac4d63a480fdd7e44391fed8158ec78aed1829a7df5e1e8eb5dd63a4ae73cbfd755ad04ffab13ced7
+  checksum: 10c0/3b039b65f863bc8ab80d185db2035b3e3d64616e4615aceab18fdce89e5952454f664babfe6d50a2ca63a4c0c54713c1d1ef9edc7bf5cee7e3bb380b8623a5d6
   languageName: node
   linkType: hard
 
@@ -13007,7 +13007,7 @@ __metadata:
     "@payloadcms/ui": "npm:3.94.2"
     "@rails/actioncable": "npm:^8.1.401"
     "@react-aria/focus": "npm:^3.22.1"
-    "@redocly/cli": "npm:2.84.0"
+    "@redocly/cli": "npm:2.87.0"
     "@stripe/react-stripe-js": "npm:^7.0.0"
     "@stripe/stripe-js": "npm:^10.1.0"
     "@stylistic/eslint-plugin": "npm:^6.0.0"
