@@ -12942,9 +12942,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"newrelic@npm:^14.13.0":
-  version: 14.13.0
-  resolution: "newrelic@npm:14.13.0"
+"newrelic@npm:^14.14.0":
+  version: 14.14.0
+  resolution: "newrelic@npm:14.14.0"
   dependencies:
     "@apm-js-collab/tracing-hooks": "npm:^0.14.0"
     "@datadog/pprof": "npm:^5.14.2"
@@ -12980,7 +12980,7 @@ __metadata:
   bin:
     newrelic: cli/index.mjs
     newrelic-naming-rules: bin/test-naming-rules.js
-  checksum: 10c0/ba23a676f82f28fad3c0e5973968f5669f8ba60a13019cf36860fcb010058d94977deaaf5854166624d27dfc73c3ddca328778de9a0016816f9d480f16b6d4ea
+  checksum: 10c0/bbc3ab696fbd8ff590b6a38ecb57060f20e34b55240f911a171dfd0fe49e9d47867469edae6fe26eb13682b32119be61ec4e8adf49c95badbfb6fcecd889a81d
   languageName: node
   linkType: hard
 
@@ -13050,7 +13050,7 @@ __metadata:
     lodash: "npm:^4.18.1"
     luxon: "npm:^3.7.2"
     maplibre-gl: "npm:^6.20.0"
-    newrelic: "npm:^14.13.0"
+    newrelic: "npm:^14.14.0"
     next: "npm:16.4.6"
     nextjs-routes: "npm:^2.2.5"
     nextjs-toploader: "npm:^3.9.17"
